@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap');
 /* SmartNTech — 3D / "4D" effects shared by index.html and every page in /blog.
    Loaded after the page's own styles so these rules win. Paired with assets/fx.js. */
 
@@ -221,3 +222,13 @@ header a.group > span > .grad-text, footer div.flex > span.font-extrabold > .gra
 header a.group > span::after, footer div.flex > span.font-extrabold::after { content: 'Smart solutions · Tech'; display: block; margin-top: .15rem; white-space: nowrap; font-size: .55rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: #4b587c; }
 .dark header a.group > span::after, footer div.flex > span.font-extrabold::after { color: #94a3b8; }
 @media (max-width: 430px) { header a.group > span::after { font-size: .45rem; letter-spacing: .08em; } }
+
+/* Stylish brand card, matching the supplied logo image */
+header a.group, footer div.flex:has(> span.font-extrabold) { background: #fff; padding: .35rem .8rem .35rem .4rem; border-radius: 1rem; box-shadow: 0 8px 24px -10px rgba(0, 179, 164, .6); transition: transform .25s, box-shadow .25s; }
+header a.group:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -10px rgba(0, 179, 164, .85); }
+footer div.flex:has(> span.font-extrabold) { width: fit-content; }
+header a.group > span, footer div.flex > span.font-extrabold { font-family: 'Space Grotesk', sans-serif !important; font-weight: 700; letter-spacing: -.02em; }
+html header a.group.group > span > span, html footer div.flex > span.font-extrabold > span { color: #0f1b3d !important; }
+html header a.group.group > span > span.grad-text, html footer div.flex > span.font-extrabold > span.grad-text { color: #00897b !important; }
+html header a.group.group > span::after, html footer div.flex > span.font-extrabold::after { color: #4b587c; font-size: .5rem; letter-spacing: .19em; margin-top: .2rem; }
+@media (max-width: 430px) { html header a.group.group { padding: .25rem .45rem .25rem .2rem; border-radius: .7rem; } html header a.group.group > span::after { font-size: .4rem; letter-spacing: .06em; } }
