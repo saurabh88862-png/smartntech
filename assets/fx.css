@@ -123,6 +123,8 @@
   section > .py-14 { padding-top: 2rem !important; padding-bottom: 2rem !important; }
   #home > .relative.z-10 { padding-top: 2rem !important; padding-bottom: 2.25rem !important; }
   footer > .py-12 { padding-top: 2rem !important; padding-bottom: 2rem !important; }
+   /* On a narrow screen the hero diamonds sit on top of the text, so keep them faint */
+.gem-sky { opacity: .4; }
   main .mt-10 { margin-top: 1.5rem !important; }
   main .mt-12 { margin-top: 1.75rem !important; }
   main .mb-10 { margin-bottom: 1.5rem !important; }
@@ -203,3 +205,8 @@ html { overflow-x: clip; } /* 3D section entrances must never cause sideways scr
 
 /* Effects run the same on every device, including phones with "reduce animations" switched on
    (often turned on automatically by battery saver). */
+
+/* Responsive safety net: let grid columns shrink so wide content never stretches the page */
+.grid > * { min-width: 0; }
+img, video, iframe { max-width: 100%; }
+p, li, h1, h2, h3, h4, td, th { overflow-wrap: break-word; }
