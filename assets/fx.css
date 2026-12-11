@@ -236,3 +236,7 @@ html header a.group.group > span::after, html footer div.flex > span.font-extrab
 /* Phones: brand and the four header buttons must share one row */
 @media (max-width: 430px) { html header a.group.group { padding: .2rem .4rem .2rem .15rem; gap: .25rem !important; flex-shrink: 0; } html header a.group.group > img.logo3d { width: 2rem !important; height: 2rem !important; } html header a.group.group > span { font-size: .92rem !important; } html header a.group.group > span::after { display: none; } html header .btn3d.btn3d { width: 1.9rem !important; height: 1.9rem !important; margin: 0 .1rem !important; } }
 @media (max-width: 640px) { html .gem-sky, html .gem-gutter { opacity: .22; } }
+
+/* Phones: show the whole logo, tagline included */
+@media (max-width: 430px) { html header a.group.group > span { font-size: .95rem !important; white-space: nowrap; } html header a.group.group > span::after { display: block; font-size: .34rem; letter-spacing: .09em; margin-top: .1rem; } }
+@media (max-width: 345px) { html header a.group.group > span::after { display: none; } }
