@@ -232,3 +232,7 @@ html header a.group.group > span > span, html footer div.flex > span.font-extrab
 html header a.group.group > span > span.grad-text, html footer div.flex > span.font-extrabold > span.grad-text { color: #00897b !important; }
 html header a.group.group > span::after, html footer div.flex > span.font-extrabold::after { color: #4b587c; font-size: .5rem; letter-spacing: .19em; margin-top: .2rem; }
 @media (max-width: 430px) { html header a.group.group { padding: .25rem .45rem .25rem .2rem; border-radius: .7rem; } html header a.group.group > span::after { font-size: .4rem; letter-spacing: .06em; } }
+
+/* Phones: brand and the four header buttons must share one row */
+@media (max-width: 430px) { html header a.group.group { padding: .2rem .4rem .2rem .15rem; gap: .25rem !important; flex-shrink: 0; } html header a.group.group > img.logo3d { width: 2rem !important; height: 2rem !important; } html header a.group.group > span { font-size: .92rem !important; } html header a.group.group > span::after { display: none; } html header .btn3d.btn3d { width: 1.9rem !important; height: 1.9rem !important; margin: 0 .1rem !important; } }
+@media (max-width: 640px) { html .gem-sky, html .gem-gutter { opacity: .22; } }
