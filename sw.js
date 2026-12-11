@@ -3,7 +3,7 @@
 // - Pages: network first (always fresh when online), cached copy when offline.
 // - Other files: cached copy first, refreshed in the background.
 // Bump VERSION whenever core files change so old caches are cleared.
-const VERSION = 'snt-v19';
+const VERSION = 'snt-v20';
 const CORE = [
   './', './index.html', './manifest.webmanifest', './blog/index.html', './blog/manifest.js',
   './assets/logo.svg', './assets/icon-192.png', './assets/icon-512.png',
